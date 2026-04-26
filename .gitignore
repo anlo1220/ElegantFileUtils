@@ -1,0 +1,19 @@
+# 忽略常見的暫存檔
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# 忽略打包工具產生的檔案
+build/
+dist/
+*.spec
+*.manifest
+
+# (備註: 本專案特意將打包好的 .exe 執行檔放置於 releases/ 供使用者下載，因此不在此忽略 releases/ 目錄)
